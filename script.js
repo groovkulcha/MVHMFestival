@@ -8,8 +8,3 @@ if(d){
     el.textContent=`${days}d ${h}h ${m}m ${sec}s`;
   },1000);
 }
-document.getElementById('signup').addEventListener('submit',e=>{
-  e.preventDefault();
-  document.getElementById('msg').textContent='Thanks! (Demo only: not saved yet.)';
-  e.target.reset();
-});
